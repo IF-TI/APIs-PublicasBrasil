@@ -39,6 +39,7 @@ Compilação de APIs públicas brasileiras (e algumas internacionais úteis) par
 | Banco Central (BCB) | https://dadosabertos.bcb.gov.br/ | Cotações, SELIC, boletins econômicos. |
 | ContaCLT | https://contaclt.com/dados/api/ | Cálculos trabalhistas de 2026 (salário líquido, INSS, IRRF, seguro-desemprego, DAS MEI), sem chave. |
 | Observatório de Taxas | https://observatoriodetaxas.tec.br/dados/ | Indicadores econômicos oficiais do Brasil (Selic, IPCA, dólar PTAX, Focus) com fonte, histórico desde 2015, JSON, CSV e servidor MCP público. |
+| AllRatesToday | https://allratestoday.com/open-api/ | Cotações oficiais de 140+ bancos centrais (incluindo a PTAX do BCB) em JSON (uso gratuito com limites). |
 
 ---
 
