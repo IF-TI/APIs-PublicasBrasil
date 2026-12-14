@@ -82,5 +82,5 @@ Compilação de APIs públicas brasileiras (e algumas internacionais úteis) par
 
 ---
 
-> Última atualização: 28/07/2025  
+> Última atualização: 14/12/2026  
 > Contribuições e sugestões são bem-vindas!
